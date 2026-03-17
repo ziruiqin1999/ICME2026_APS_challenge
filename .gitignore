@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/
+APS_challenge/data/
+
+# Checkpoints
+checkpoint/
+checkpoints/
+APS_challenge/checkpoint/
+*.pth
+*.pt
+*.ckpt
+
+# Logs / outputs
+*.log
+test_outputs/
+APS_challenge/test_outputs/
+
+# Editor / system
+.vscode/
+.DS_Store
